@@ -1,0 +1,10 @@
+month,commodity,display_name,unit,price_egp,price_12m_ago,yoy,weight_pct,contribution_share_pct
+2026-10,Tomatoes,Tomatoes,KG,21.7,13.1,65.65,7.14,63.49
+2026-10,"Meat (chicken, farm)","Chicken (farm, whole)",KG,87.5,77.6,12.76,7.14,12.34
+2026-10,Oil (cotton),Cottonseed oil (800 g),800 G,66.4,59.9,10.85,7.14,10.49
+2026-10,Milk (fresh),Fresh milk,KG,36.4,33.1,9.97,7.14,9.64
+2026-10,Lentils,Lentils,KG,66.9,62.0,7.9,7.14,7.64
+2026-10,Wheat flour,"Wheat flour (unpacked, 72%)",KG,24.2,22.6,7.08,7.14,6.85
+2026-10,"Beans (fava, dry)",Fava beans (dry),KG,58.3,56.0,4.11,7.14,3.97
+2026-10,Rice,Rice,KG,29.7,29.1,2.06,7.14,1.99
+2026-10,Eggs,Eggs,piece,4.4,5.3,-16.98,7.14,-16.42

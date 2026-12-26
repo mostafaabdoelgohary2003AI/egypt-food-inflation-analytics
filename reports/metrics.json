@@ -1,0 +1,192 @@
+{
+  "generated_utc": "2026-12-26T10:45:09Z",
+  "kpis": [
+    {
+      "key": "food_inflation_latest",
+      "label": "Food inflation, latest month",
+      "unit": "%",
+      "note": "Published food CPI, year on year",
+      "value": 5.39,
+      "as_of": "2026-06",
+      "hidden": false,
+      "digits": 2
+    },
+    {
+      "key": "food_inflation_peak",
+      "label": "Highest food inflation on record",
+      "unit": "%",
+      "note": "Peak month of the 26-year series",
+      "value": 73.59,
+      "as_of": "2023-09",
+      "hidden": false,
+      "digits": 1
+    },
+    {
+      "key": "general_inflation_latest",
+      "label": "General inflation, latest month",
+      "unit": "%",
+      "note": "All-items CPI, year on year",
+      "value": 14.33,
+      "as_of": "2026-06",
+      "hidden": false,
+      "digits": 2
+    },
+    {
+      "key": "food_cpi_cumulative_since_2022_01",
+      "label": "Food CPI rise since January 2022",
+      "unit": "%",
+      "note": "Cumulative, not annualised",
+      "value": 185.41,
+      "as_of": "2026-06",
+      "hidden": false,
+      "digits": 0
+    },
+    {
+      "key": "food_cpi_cumulative_since_2015_01",
+      "label": "Food CPI rise since January 2015",
+      "unit": "%",
+      "note": "Hidden reference value",
+      "value": 570.22,
+      "as_of": "2026-06",
+      "hidden": true,
+      "digits": 1
+    },
+    {
+      "key": "basket_cost_latest_modern14",
+      "label": "14-item basket cost",
+      "unit": "EGP",
+      "note": "Last month with every item priced",
+      "value": 673.2,
+      "as_of": "2026-03",
+      "hidden": false,
+      "digits": 2
+    },
+    {
+      "key": "egp_per_usd_latest",
+      "label": "EGP per USD",
+      "unit": "EGP",
+      "note": "Official monthly rate",
+      "value": 50.25,
+      "as_of": "2026-07",
+      "hidden": false,
+      "digits": 2
+    },
+    {
+      "key": "egp_per_usd_2022_01",
+      "label": "EGP per USD, January 2022",
+      "unit": "EGP",
+      "note": "Hidden reference value",
+      "value": 15.66,
+      "as_of": "2022-01",
+      "hidden": true,
+      "digits": 1
+    },
+    {
+      "key": "egp_depreciation_since_2022_01",
+      "label": "Pound depreciation since January 2022",
+      "unit": "%",
+      "note": "EGP per USD, cumulative",
+      "value": 220.86,
+      "as_of": "2026-07",
+      "hidden": false,
+      "digits": 0
+    },
+    {
+      "key": "basket_yoy_latest_modern14",
+      "label": "Basket index, year on year",
+      "unit": "%",
+      "note": "Latest month with a 12-month match",
+      "value": 12.42,
+      "as_of": "2026-10",
+      "hidden": false,
+      "digits": 1
+    }
+  ],
+  "validation": [
+    {
+      "basket_id": "long6",
+      "months": 165,
+      "first_month": "2012-01",
+      "last_month": "2026-03",
+      "correlation": 0.847,
+      "mean_abs_difference_pp": 9.91,
+      "mean_difference_pp": -2.37
+    },
+    {
+      "basket_id": "modern14",
+      "months": 52,
+      "first_month": "2022-01",
+      "last_month": "2026-06",
+      "correlation": 0.964,
+      "mean_abs_difference_pp": 5.08,
+      "mean_difference_pp": 0.48
+    }
+  ],
+  "episodes": [
+    {
+      "start_month": "2008-08",
+      "end_month": "2008-08",
+      "months_above_30": 1,
+      "peak_yoy": 30.88,
+      "peak_month": "2008-08"
+    },
+    {
+      "start_month": "2017-01",
+      "end_month": "2017-11",
+      "months_above_30": 11,
+      "peak_yoy": 43.58,
+      "peak_month": "2017-04"
+    },
+    {
+      "start_month": "2022-12",
+      "end_month": "2024-06",
+      "months_above_30": 19,
+      "peak_yoy": 73.59,
+      "peak_month": "2023-09"
+    }
+  ],
+  "passthrough_2022": [
+    {
+      "lag": 0,
+      "n": 54,
+      "correlation": 0.679,
+      "slope": 0.523
+    },
+    {
+      "lag": 1,
+      "n": 53,
+      "correlation": 0.671,
+      "slope": 0.519
+    },
+    {
+      "lag": 2,
+      "n": 52,
+      "correlation": 0.652,
+      "slope": 0.508
+    },
+    {
+      "lag": 3,
+      "n": 51,
+      "correlation": 0.637,
+      "slope": 0.5
+    },
+    {
+      "lag": 4,
+      "n": 50,
+      "correlation": 0.61,
+      "slope": 0.485
+    },
+    {
+      "lag": 5,
+      "n": 49,
+      "correlation": 0.56,
+      "slope": 0.454
+    },
+    {
+      "lag": 6,
+      "n": 48,
+      "correlation": 0.499,
+      "slope": 0.412
+    }
+  ]
+}

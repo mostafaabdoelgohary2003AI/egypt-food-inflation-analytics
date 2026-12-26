@@ -1,0 +1,12 @@
+metric,as_of,value
+food_inflation_latest,2026-06,5.39
+food_inflation_peak,2023-09,73.59
+general_inflation_latest,2026-06,14.33
+food_cpi_cumulative_since_2022_01,2026-06,185.41
+food_cpi_cumulative_since_2015_01,2026-06,570.22
+basket_cost_latest_modern14,2026-03,673.2
+basket_cost_first_modern14,2021-01,212.27
+egp_per_usd_latest,2026-07,50.25
+egp_per_usd_2022_01,2022-01,15.66
+egp_depreciation_since_2022_01,2026-07,220.86
+basket_yoy_latest_modern14,2026-10,12.42

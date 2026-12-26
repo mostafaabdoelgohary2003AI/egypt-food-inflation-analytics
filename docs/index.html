@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Egypt food inflation | 26 years of official CPI and retail prices</title>
+<meta name="description" content="Monthly food inflation in Egypt from the official CPI, a 14-item retail basket built from WFP market prices, and the pound. Every figure comes from a reproducible SQL pipeline." />
+<link rel="stylesheet" href="fonts/poppins.css" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <div class="brand">
+      <span class="mark" aria-hidden="true"><i></i><i></i></span>
+      <span class="brand-text">Egypt food inflation<span class="brand-sub">داتا حقيقية · SQL · داشبورد</span></span>
+    </div>
+    <nav class="topnav">
+      <a href="#record">Record</a>
+      <a href="#basket">Basket</a>
+      <a href="#drivers">Drivers</a>
+      <a href="#pound">Pound</a>
+      <a href="#insights">Insights</a>
+      <a href="#sources">Sources</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <p class="eyebrow">Data analytics project · Egypt</p>
+    <h1>Food inflation, measured two ways</h1>
+    <p class="lede">
+      The official monthly food price index from 2000 to 2026, next to a basket built from
+      real retail prices for 14 staples, next to the pound. One pipeline: raw files in,
+      SQL out, no hand-typed numbers.
+    </p>
+    <p class="lede-ar" dir="rtl">مؤشر أسعار الغذاء الرسمي الشهري لمصر، مع سلة أسعار تجزئة حقيقية لـ14 سلعة، وسعر الجنيه. كل رقم هنا خارج من تشغيل SQL على ملفات البيانات الأصلية.</p>
+    <div class="meta-row">
+      <span class="chip" id="chip-cpi">CPI: …</span>
+      <span class="chip" id="chip-prices">Prices: …</span>
+      <span class="chip" id="chip-generated">Built: …</span>
+    </div>
+  </section>
+
+  <section class="wrap kpis" id="kpis" aria-label="Headline numbers"></section>
+
+  <section class="wrap section" id="record">
+    <div class="section-head">
+      <div>
+        <h2>The 26-year record</h2>
+        <p>Index levels (2015 = 100) and year-on-year change, both from the published monthly series.</p>
+      </div>
+      <div class="segmented" role="group" aria-label="Time range">
+        <button data-start="2000-01" class="active">All</button>
+        <button data-start="2015-01">2015+</button>
+        <button data-start="2021-01">2021+</button>
+        <button data-start="2024-01">Last 24m</button>
+      </div>
+    </div>
+    <div class="grid two">
+      <article class="card">
+        <header><h3>Food versus all items</h3><p>CPI index, 2015 = 100</p></header>
+        <div class="canvas-box tall"><canvas id="chart-index"></canvas></div>
+      </article>
+      <article class="card">
+        <header><h3>Year-on-year inflation</h3><p>Percent, published monthly</p></header>
+        <div class="canvas-box tall"><canvas id="chart-yoy"></canvas></div>
+      </article>
+    </div>
+    <div class="callout" id="episodes"></div>
+  </section>
+
+  <section class="wrap section" id="basket">
+    <div class="section-head">
+      <div>
+        <h2>What a basket actually costs</h2>
+        <p>One unit of each item (1 kg, 1 litre, one 800 g oil bottle, one 8-piece cheese pack, one egg), priced from WFP retail data.</p>
+      </div>
+      <span class="badge" id="validation-badge">Validation: …</span>
+    </div>
+    <div class="grid two">
+      <article class="card">
+        <header><h3>Basket cost in pounds</h3><p>Months where all 14 items are priced</p></header>
+        <div class="canvas-box"><canvas id="chart-cost"></canvas></div>
+      </article>
+      <article class="card">
+        <header><h3>Basket index versus official CPI</h3><p>Chain-linked index, first month = 100</p></header>
+        <div class="canvas-box"><canvas id="chart-basket"></canvas></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="wrap section" id="drivers">
+    <div class="section-head">
+      <div>
+        <h2>Who moved the index</h2>
+        <p>Latest month with a 12-month comparison for each basket item.</p>
+      </div>
+    </div>
+    <div class="grid two">
+      <article class="card">
+        <header><h3>Contribution to the basket's annual change</h3><p>Weight x item inflation, share of the total</p></header>
+        <div class="canvas-box"><canvas id="chart-contribution"></canvas></div>
+      </article>
+      <article class="card">
+        <header><h3>Price change by commodity</h3><p>Year on year, latest priced month per item</p></header>
+        <div class="canvas-box"><canvas id="chart-commodities"></canvas></div>
+      </article>
+    </div>
+    <article class="card table-card">
+      <header><h3>Commodity table</h3><p>Sorted by annual change; the month column is each item's own last price</p></header>
+      <div class="table-scroll"><table id="commodity-table"><thead></thead><tbody></tbody></table></div>
+    </article>
+  </section>
+
+  <section class="wrap section" id="season">
+    <div class="section-head">
+      <div>
+        <h2>Seasonality</h2>
+        <p>Each commodity divided by its own 12-month moving average. 1.00 is a normal month.</p>
+      </div>
+    </div>
+    <article class="card">
+      <header><h3>Fresh produce has a calendar</h3><p>Ratio-to-moving-average factors, four or more years of data</p></header>
+      <div class="canvas-box"><canvas id="chart-season"></canvas></div>
+    </article>
+  </section>
+
+  <section class="wrap section" id="pound">
+    <div class="section-head">
+      <div>
+        <h2>The pound</h2>
+        <p>EGP per USD against food inflation, and how the two line up at different lags.</p>
+      </div>
+    </div>
+    <div class="grid two">
+      <article class="card">
+        <header><h3>Exchange rate and food inflation</h3><p>Left axis: EGP per USD. Right axis: food inflation, %</p></header>
+        <div class="canvas-box"><canvas id="chart-fx"></canvas></div>
+      </article>
+      <article class="card">
+        <header><h3>Lag test</h3><p>Correlation between 12-month depreciation and food inflation</p></header>
+        <div class="canvas-box"><canvas id="chart-lag"></canvas></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="wrap section" id="insights">
+    <div class="section-head">
+      <div>
+        <h2>What the data says</h2>
+        <p>Every sentence below is generated from the query results at build time, with the query named on each card.</p>
+      </div>
+    </div>
+    <div class="insights" id="insights-list"></div>
+    <article class="card arabic" dir="rtl">
+      <h3>الملخص بالعربي</h3>
+      <ul id="insights-ar"></ul>
+    </article>
+  </section>
+
+  <section class="wrap section" id="sources">
+    <div class="section-head">
+      <div>
+        <h2>Sources and method</h2>
+        <p>Files are downloaded with checksums, cleaned by one script, queried by SQL, and rendered here.</p>
+      </div>
+    </div>
+    <div class="grid two">
+      <article class="card">
+        <header><h3>Data sources</h3><p>Retrieved by <code>etl/download_data.py</code></p></header>
+        <ul class="source-list" id="source-list"></ul>
+      </article>
+      <article class="card">
+        <header><h3>Honest limits</h3><p>What this project does not claim</p></header>
+        <ul class="limits" id="limits-list"></ul>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap footer">
+  <p id="footer-note">Egypt food inflation. Built with Instinct's help. Data: WFP VAM and FAOSTAT via HDX.</p>
+</footer>
+
+<script src="vendor/chart.umd.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

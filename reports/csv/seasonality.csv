@@ -1,0 +1,337 @@
+commodity,display_name,month_num,years,seasonal_factor
+"Beans (fava, dry)",Fava beans (dry),1,16,1.0361
+"Beans (fava, dry)",Fava beans (dry),2,16,1.0665
+"Beans (fava, dry)",Fava beans (dry),3,15,1.0662
+"Beans (fava, dry)",Fava beans (dry),4,15,1.0352
+"Beans (fava, dry)",Fava beans (dry),5,15,0.9951
+"Beans (fava, dry)",Fava beans (dry),6,16,0.9834
+"Beans (fava, dry)",Fava beans (dry),7,15,0.9751
+"Beans (fava, dry)",Fava beans (dry),8,15,0.9676
+"Beans (fava, dry)",Fava beans (dry),9,15,0.9453
+"Beans (fava, dry)",Fava beans (dry),10,15,0.9952
+"Beans (fava, dry)",Fava beans (dry),11,15,0.9869
+"Beans (fava, dry)",Fava beans (dry),12,16,0.9951
+Cheese,Cheese,1,6,1.0037
+Cheese,Cheese,2,6,1.0185
+Cheese,Cheese,3,7,1.0122
+Cheese,Cheese,4,7,1.0051
+Cheese,Cheese,5,6,1.002
+Cheese,Cheese,6,7,0.994
+Cheese,Cheese,7,7,0.9956
+Cheese,Cheese,8,6,0.9873
+Cheese,Cheese,9,6,0.9893
+Cheese,Cheese,10,6,0.9955
+Cheese,Cheese,11,6,1.0074
+Cheese,Cheese,12,6,1.0092
+"Cheese (local, processed, Nesto)","Processed cheese (Nesto, 8 pcs)",1,4,1.0217
+"Cheese (local, processed, Nesto)","Processed cheese (Nesto, 8 pcs)",2,4,1.035
+"Cheese (local, processed, Nesto)","Processed cheese (Nesto, 8 pcs)",3,4,1.0197
+"Cheese (local, processed, Nesto)","Processed cheese (Nesto, 8 pcs)",4,4,1.0075
+"Cheese (local, processed, Nesto)","Processed cheese (Nesto, 8 pcs)",5,5,0.9984
+"Cheese (local, processed, Nesto)","Processed cheese (Nesto, 8 pcs)",6,5,0.9906
+"Cheese (local, processed, Nesto)","Processed cheese (Nesto, 8 pcs)",7,5,0.9837
+"Cheese (local, processed, Nesto)","Processed cheese (Nesto, 8 pcs)",8,5,0.9744
+"Cheese (local, processed, Nesto)","Processed cheese (Nesto, 8 pcs)",9,5,1.0072
+"Cheese (local, processed, Nesto)","Processed cheese (Nesto, 8 pcs)",10,5,1.0182
+"Cheese (local, processed, Nesto)","Processed cheese (Nesto, 8 pcs)",11,5,1.0205
+"Cheese (local, processed, Nesto)","Processed cheese (Nesto, 8 pcs)",12,5,1.024
+Cheese (picon),Cheese (picon),1,6,1.0239
+Cheese (picon),Cheese (picon),2,6,1.0243
+Cheese (picon),Cheese (picon),3,7,1.0061
+Cheese (picon),Cheese (picon),4,7,0.995
+Cheese (picon),Cheese (picon),5,6,0.9859
+Cheese (picon),Cheese (picon),6,7,0.9825
+Cheese (picon),Cheese (picon),7,7,0.9739
+Cheese (picon),Cheese (picon),8,6,0.9559
+Cheese (picon),Cheese (picon),9,6,1.0024
+Cheese (picon),Cheese (picon),10,6,1.0311
+Cheese (picon),Cheese (picon),11,6,1.0242
+Cheese (picon),Cheese (picon),12,6,1.04
+Cucumbers (medium sized),Cucumbers,1,4,1.0351
+Cucumbers (medium sized),Cucumbers,2,4,1.0486
+Cucumbers (medium sized),Cucumbers,3,4,1.0799
+Cucumbers (medium sized),Cucumbers,4,4,1.0466
+Cucumbers (medium sized),Cucumbers,5,5,0.9166
+Cucumbers (medium sized),Cucumbers,6,5,0.9433
+Cucumbers (medium sized),Cucumbers,7,5,0.9551
+Cucumbers (medium sized),Cucumbers,8,5,1.061
+Cucumbers (medium sized),Cucumbers,9,5,1.1356
+Cucumbers (medium sized),Cucumbers,10,5,0.998
+Cucumbers (medium sized),Cucumbers,11,5,0.897
+Cucumbers (medium sized),Cucumbers,12,5,0.9972
+Eggs,Eggs,1,13,1.0127
+Eggs,Eggs,2,13,1.056
+Eggs,Eggs,3,12,1.0356
+Eggs,Eggs,4,12,1.007
+Eggs,Eggs,5,13,0.9666
+Eggs,Eggs,6,14,0.9594
+Eggs,Eggs,7,13,0.9954
+Eggs,Eggs,8,13,0.9845
+Eggs,Eggs,9,13,0.9936
+Eggs,Eggs,10,13,1.0313
+Eggs,Eggs,11,13,1.0169
+Eggs,Eggs,12,13,0.9948
+Fish (tilapia),Tilapia,1,4,0.9481
+Fish (tilapia),Tilapia,2,4,1.0044
+Fish (tilapia),Tilapia,3,4,1.0073
+Fish (tilapia),Tilapia,4,4,1.0484
+Fish (tilapia),Tilapia,5,5,1.074
+Fish (tilapia),Tilapia,6,5,1.0486
+Fish (tilapia),Tilapia,7,5,1.0089
+Fish (tilapia),Tilapia,8,5,1.0106
+Fish (tilapia),Tilapia,9,5,0.9958
+Fish (tilapia),Tilapia,10,5,0.9843
+Fish (tilapia),Tilapia,11,5,0.9656
+Fish (tilapia),Tilapia,12,5,0.9466
+Garlic,Garlic,1,12,1.0943
+Garlic,Garlic,2,12,1.0931
+Garlic,Garlic,3,11,1.015
+Garlic,Garlic,4,12,0.8282
+Garlic,Garlic,5,11,0.8401
+Garlic,Garlic,6,12,0.8841
+Garlic,Garlic,7,12,0.9271
+Garlic,Garlic,8,11,0.9323
+Garlic,Garlic,9,11,1.0487
+Garlic,Garlic,10,11,1.0741
+Garlic,Garlic,11,11,1.0755
+Garlic,Garlic,12,12,1.1204
+Ghee (artificial),Ghee (artificial),1,5,0.9686
+Ghee (artificial),Ghee (artificial),2,5,0.985
+Ghee (artificial),Ghee (artificial),3,4,1.059
+Ghee (artificial),Ghee (artificial),4,4,1.0154
+Ghee (artificial),Ghee (artificial),5,5,1.016
+Ghee (artificial),Ghee (artificial),6,4,1.0251
+Ghee (artificial),Ghee (artificial),7,4,1.0048
+Ghee (artificial),Ghee (artificial),8,4,1.005
+Ghee (artificial),Ghee (artificial),9,4,1.026
+Ghee (artificial),Ghee (artificial),10,4,1.0042
+Ghee (artificial),Ghee (artificial),11,4,0.9873
+Ghee (artificial),Ghee (artificial),12,5,0.9724
+Ghee (natural),Ghee (natural),1,12,1.0161
+Ghee (natural),Ghee (natural),2,12,1.0338
+Ghee (natural),Ghee (natural),3,11,1.0209
+Ghee (natural),Ghee (natural),4,12,0.9944
+Ghee (natural),Ghee (natural),5,11,1.0014
+Ghee (natural),Ghee (natural),6,12,0.9795
+Ghee (natural),Ghee (natural),7,12,0.9809
+Ghee (natural),Ghee (natural),8,11,0.9991
+Ghee (natural),Ghee (natural),9,11,0.9911
+Ghee (natural),Ghee (natural),10,11,1.0
+Ghee (natural),Ghee (natural),11,11,1.0114
+Ghee (natural),Ghee (natural),12,12,1.0098
+Lentils,Lentils,1,16,1.0202
+Lentils,Lentils,2,16,1.0419
+Lentils,Lentils,3,15,1.0362
+Lentils,Lentils,4,15,1.039
+Lentils,Lentils,5,15,1.0123
+Lentils,Lentils,6,16,0.999
+Lentils,Lentils,7,15,0.9925
+Lentils,Lentils,8,15,0.9891
+Lentils,Lentils,9,15,0.9539
+Lentils,Lentils,10,15,0.9696
+Lentils,Lentils,11,15,0.9844
+Lentils,Lentils,12,16,0.9863
+Meat (beef),Meat (beef),1,5,1.0104
+Meat (beef),Meat (beef),2,5,1.0025
+Meat (beef),Meat (beef),3,4,0.9974
+Meat (beef),Meat (beef),4,5,0.9572
+Meat (beef),Meat (beef),5,5,0.9867
+Meat (beef),Meat (beef),6,4,0.9693
+Meat (beef),Meat (beef),7,4,0.9885
+Meat (beef),Meat (beef),8,4,1.0032
+Meat (beef),Meat (beef),9,4,1.0043
+Meat (beef),Meat (beef),10,4,1.0514
+Meat (beef),Meat (beef),11,4,1.044
+Meat (beef),Meat (beef),12,5,1.0069
+"Meat (beef, without bones)","Meat (beef, without bones)",1,6,0.9893
+"Meat (beef, without bones)","Meat (beef, without bones)",2,6,0.9875
+"Meat (beef, without bones)","Meat (beef, without bones)",3,7,0.9982
+"Meat (beef, without bones)","Meat (beef, without bones)",4,7,1.0071
+"Meat (beef, without bones)","Meat (beef, without bones)",5,6,1.0122
+"Meat (beef, without bones)","Meat (beef, without bones)",6,7,1.013
+"Meat (beef, without bones)","Meat (beef, without bones)",7,7,1.0145
+"Meat (beef, without bones)","Meat (beef, without bones)",8,6,1.0144
+"Meat (beef, without bones)","Meat (beef, without bones)",9,6,1.0149
+"Meat (beef, without bones)","Meat (beef, without bones)",10,6,1.001
+"Meat (beef, without bones)","Meat (beef, without bones)",11,6,0.986
+"Meat (beef, without bones)","Meat (beef, without bones)",12,6,0.9884
+"Meat (chicken, farm)","Chicken (farm, whole)",1,5,0.9602
+"Meat (chicken, farm)","Chicken (farm, whole)",2,5,1.1644
+"Meat (chicken, farm)","Chicken (farm, whole)",3,5,1.2151
+"Meat (chicken, farm)","Chicken (farm, whole)",4,4,1.1499
+"Meat (chicken, farm)","Chicken (farm, whole)",5,6,1.0957
+"Meat (chicken, farm)","Chicken (farm, whole)",6,6,1.0436
+"Meat (chicken, farm)","Chicken (farm, whole)",7,5,0.9945
+"Meat (chicken, farm)","Chicken (farm, whole)",8,5,0.8986
+"Meat (chicken, farm)","Chicken (farm, whole)",9,5,0.8916
+"Meat (chicken, farm)","Chicken (farm, whole)",10,5,0.9398
+"Meat (chicken, farm)","Chicken (farm, whole)",11,5,0.8966
+"Meat (chicken, farm)","Chicken (farm, whole)",12,5,0.8606
+"Meat (chicken, frozen)","Meat (chicken, frozen)",1,12,0.9385
+"Meat (chicken, frozen)","Meat (chicken, frozen)",2,12,0.9937
+"Meat (chicken, frozen)","Meat (chicken, frozen)",3,11,1.0405
+"Meat (chicken, frozen)","Meat (chicken, frozen)",4,12,1.0721
+"Meat (chicken, frozen)","Meat (chicken, frozen)",5,11,1.0712
+"Meat (chicken, frozen)","Meat (chicken, frozen)",6,12,1.063
+"Meat (chicken, frozen)","Meat (chicken, frozen)",7,12,1.0411
+"Meat (chicken, frozen)","Meat (chicken, frozen)",8,11,1.0091
+"Meat (chicken, frozen)","Meat (chicken, frozen)",9,11,0.961
+"Meat (chicken, frozen)","Meat (chicken, frozen)",10,11,0.9553
+"Meat (chicken, frozen)","Meat (chicken, frozen)",11,11,0.9514
+"Meat (chicken, frozen)","Meat (chicken, frozen)",12,12,0.9204
+Milk (fresh),Fresh milk,1,5,0.9952
+Milk (fresh),Fresh milk,2,5,1.0179
+Milk (fresh),Fresh milk,3,5,1.0221
+Milk (fresh),Fresh milk,4,4,1.021
+Milk (fresh),Fresh milk,5,6,1.0157
+Milk (fresh),Fresh milk,6,6,1.0085
+Milk (fresh),Fresh milk,7,5,1.0
+Milk (fresh),Fresh milk,8,5,1.0021
+Milk (fresh),Fresh milk,9,5,1.0058
+Milk (fresh),Fresh milk,10,5,1.0054
+Milk (fresh),Fresh milk,11,5,0.973
+Milk (fresh),Fresh milk,12,5,0.9837
+Oil (cotton),Cottonseed oil (800 g),1,5,1.0161
+Oil (cotton),Cottonseed oil (800 g),2,5,1.095
+Oil (cotton),Cottonseed oil (800 g),3,5,1.0839
+Oil (cotton),Cottonseed oil (800 g),4,4,1.0637
+Oil (cotton),Cottonseed oil (800 g),5,6,1.0204
+Oil (cotton),Cottonseed oil (800 g),6,6,1.0101
+Oil (cotton),Cottonseed oil (800 g),7,5,0.9935
+Oil (cotton),Cottonseed oil (800 g),8,5,0.9748
+Oil (cotton),Cottonseed oil (800 g),9,5,0.9627
+Oil (cotton),Cottonseed oil (800 g),10,5,0.9332
+Oil (cotton),Cottonseed oil (800 g),11,5,0.9698
+Oil (cotton),Cottonseed oil (800 g),12,5,0.9497
+Oil (maize),Oil (maize),1,11,1.0147
+Oil (maize),Oil (maize),2,11,1.0288
+Oil (maize),Oil (maize),3,10,1.0205
+Oil (maize),Oil (maize),4,11,1.014
+Oil (maize),Oil (maize),5,10,1.0142
+Oil (maize),Oil (maize),6,11,0.9954
+Oil (maize),Oil (maize),7,12,0.9923
+Oil (maize),Oil (maize),8,11,0.976
+Oil (maize),Oil (maize),9,10,0.9794
+Oil (maize),Oil (maize),10,10,0.9913
+Oil (maize),Oil (maize),11,10,0.9945
+Oil (maize),Oil (maize),12,11,1.0003
+Oil (mixed),Oil (mixed),1,6,1.0314
+Oil (mixed),Oil (mixed),2,6,1.0269
+Oil (mixed),Oil (mixed),3,7,1.0156
+Oil (mixed),Oil (mixed),4,7,1.0178
+Oil (mixed),Oil (mixed),5,6,1.0067
+Oil (mixed),Oil (mixed),6,7,1.0044
+Oil (mixed),Oil (mixed),7,7,0.9966
+Oil (mixed),Oil (mixed),8,6,0.9781
+Oil (mixed),Oil (mixed),9,6,0.9725
+Oil (mixed),Oil (mixed),10,6,0.9687
+Oil (mixed),Oil (mixed),11,6,1.0116
+Oil (mixed),Oil (mixed),12,6,0.9935
+Oil (sunflower),Oil (sunflower),1,7,1.0174
+Oil (sunflower),Oil (sunflower),2,7,1.0176
+Oil (sunflower),Oil (sunflower),3,7,1.0155
+Oil (sunflower),Oil (sunflower),4,7,1.0076
+Oil (sunflower),Oil (sunflower),5,6,1.0046
+Oil (sunflower),Oil (sunflower),6,7,1.0073
+Oil (sunflower),Oil (sunflower),7,7,1.0038
+Oil (sunflower),Oil (sunflower),8,6,0.9862
+Oil (sunflower),Oil (sunflower),9,6,0.9798
+Oil (sunflower),Oil (sunflower),10,6,0.9834
+Oil (sunflower),Oil (sunflower),11,7,1.0064
+Oil (sunflower),Oil (sunflower),12,7,1.0179
+Onions (red),Onions (red),1,11,1.1047
+Onions (red),Onions (red),2,11,1.1
+Onions (red),Onions (red),3,10,1.0791
+Onions (red),Onions (red),4,11,1.1382
+Onions (red),Onions (red),5,11,0.9446
+Onions (red),Onions (red),6,11,0.8648
+Onions (red),Onions (red),7,11,0.8657
+Onions (red),Onions (red),8,10,0.8695
+Onions (red),Onions (red),9,10,0.9576
+Onions (red),Onions (red),10,10,1.0266
+Onions (red),Onions (red),11,10,1.0548
+Onions (red),Onions (red),12,11,1.0372
+Onions (white),Onions (white),1,5,1.08
+Onions (white),Onions (white),2,5,1.0208
+Onions (white),Onions (white),3,4,0.8537
+Onions (white),Onions (white),4,5,0.9536
+Onions (white),Onions (white),5,5,0.9042
+Onions (white),Onions (white),6,5,0.8824
+Onions (white),Onions (white),7,5,0.9951
+Onions (white),Onions (white),8,5,0.9474
+Onions (white),Onions (white),9,4,1.1313
+Onions (white),Onions (white),10,4,1.196
+Onions (white),Onions (white),11,4,1.1071
+Onions (white),Onions (white),12,5,1.0388
+Pasta,Pasta,1,15,1.0188
+Pasta,Pasta,2,15,1.0338
+Pasta,Pasta,3,14,1.0135
+Pasta,Pasta,4,15,1.0133
+Pasta,Pasta,5,14,1.0012
+Pasta,Pasta,6,15,1.0005
+Pasta,Pasta,7,15,0.9885
+Pasta,Pasta,8,15,0.9767
+Pasta,Pasta,9,15,0.9846
+Pasta,Pasta,10,15,1.0034
+Pasta,Pasta,11,15,0.9911
+Pasta,Pasta,12,16,1.0022
+Potatoes,Potatoes,1,12,0.9299
+Potatoes,Potatoes,2,12,0.8559
+Potatoes,Potatoes,3,11,0.8921
+Potatoes,Potatoes,4,12,0.974
+Potatoes,Potatoes,5,11,0.8895
+Potatoes,Potatoes,6,12,0.8576
+Potatoes,Potatoes,7,12,0.938
+Potatoes,Potatoes,8,11,1.0511
+Potatoes,Potatoes,9,11,1.1161
+Potatoes,Potatoes,10,11,1.2086
+Potatoes,Potatoes,11,11,1.2159
+Potatoes,Potatoes,12,12,1.0425
+Rice,Rice,1,16,0.9832
+Rice,Rice,2,16,1.0054
+Rice,Rice,3,15,1.0214
+Rice,Rice,4,15,1.0079
+Rice,Rice,5,15,1.0312
+Rice,Rice,6,16,1.0348
+Rice,Rice,7,15,1.0157
+Rice,Rice,8,15,1.0001
+Rice,Rice,9,15,0.9817
+Rice,Rice,10,15,0.9847
+Rice,Rice,11,15,0.9875
+Rice,Rice,12,15,0.9771
+Sugar,Sugar,1,15,1.0139
+Sugar,Sugar,2,15,1.0164
+Sugar,Sugar,3,14,1.0201
+Sugar,Sugar,4,15,1.0054
+Sugar,Sugar,5,14,1.0074
+Sugar,Sugar,6,15,0.9867
+Sugar,Sugar,7,15,0.9714
+Sugar,Sugar,8,15,0.9893
+Sugar,Sugar,9,15,0.995
+Sugar,Sugar,10,15,0.9889
+Sugar,Sugar,11,15,1.0097
+Sugar,Sugar,12,16,1.0318
+Tomatoes,Tomatoes,1,16,0.7722
+Tomatoes,Tomatoes,2,16,0.7792
+Tomatoes,Tomatoes,3,15,0.919
+Tomatoes,Tomatoes,4,15,1.1606
+Tomatoes,Tomatoes,5,15,1.1389
+Tomatoes,Tomatoes,6,16,0.8903
+Tomatoes,Tomatoes,7,15,0.8004
+Tomatoes,Tomatoes,8,15,0.979
+Tomatoes,Tomatoes,9,15,1.3079
+Tomatoes,Tomatoes,10,15,1.3767
+Tomatoes,Tomatoes,11,15,1.0683
+Tomatoes,Tomatoes,12,16,0.8488
+Wheat flour,"Wheat flour (unpacked, 72%)",1,16,1.0147
+Wheat flour,"Wheat flour (unpacked, 72%)",2,16,1.023
+Wheat flour,"Wheat flour (unpacked, 72%)",3,15,1.0244
+Wheat flour,"Wheat flour (unpacked, 72%)",4,15,1.0137
+Wheat flour,"Wheat flour (unpacked, 72%)",5,15,1.002
+Wheat flour,"Wheat flour (unpacked, 72%)",6,16,0.994
+Wheat flour,"Wheat flour (unpacked, 72%)",7,15,0.9779
+Wheat flour,"Wheat flour (unpacked, 72%)",8,15,0.9868
+Wheat flour,"Wheat flour (unpacked, 72%)",9,15,0.985
+Wheat flour,"Wheat flour (unpacked, 72%)",10,15,1.023
+Wheat flour,"Wheat flour (unpacked, 72%)",11,15,0.9947
+Wheat flour,"Wheat flour (unpacked, 72%)",12,16,0.9829

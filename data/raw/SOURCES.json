@@ -1,0 +1,35 @@
+[
+  {
+    "file": "wfp_food_prices_egy.csv",
+    "title": "Egypt - Food Prices (WFP VAM retail prices, national average)",
+    "publisher": "World Food Programme Vulnerability Analysis and Mapping (WFP VAM), via HDX",
+    "dataset_page": "https://data.humdata.org/dataset/wfp-food-prices-for-egypt",
+    "url": "https://data.humdata.org/dataset/230e991f-3438-4763-8044-e424b5a67bec/resource/561cea27-29af-40b8-bf3f-633c734cecb2/download/wfp_food_prices_egy.csv",
+    "license": "CC BY-IGO",
+    "retrieved_utc": "2026-12-26T10:35:38Z",
+    "bytes": 420481,
+    "sha256": "547fabeee30ddd37ae6f6b2ccbb817f00b712c05a2aeaf025a667c4f5bdd9e1a"
+  },
+  {
+    "file": "faostat_cpi_egy.csv",
+    "title": "Egypt - Consumer price indices, monthly (food, general, food price inflation)",
+    "publisher": "FAOSTAT consumer price indices, via HDX",
+    "dataset_page": "https://data.humdata.org/dataset/egy-faostat-food-prices",
+    "url": "https://data.humdata.org/dataset/cf5df9f6-ec62-43c0-942c-03b4b4b1e28b/resource/e029b312-c19b-479e-891e-26aa6ee2651c/download/egy_faostat_consumer_price_indices.csv",
+    "license": "CC BY-4.0",
+    "retrieved_utc": "2026-12-26T10:35:38Z",
+    "bytes": 136107,
+    "sha256": "d32e702c879099f7d6c8e9b38876cedfd6a9c5c179b26ae981473834ac6740c8"
+  },
+  {
+    "file": "faostat_fx_egy.csv",
+    "title": "Egypt - Exchange rate, EGP per USD, monthly",
+    "publisher": "FAOSTAT exchange rates, via HDX",
+    "dataset_page": "https://data.humdata.org/dataset/egy-faostat-food-prices",
+    "url": "https://data.humdata.org/dataset/cf5df9f6-ec62-43c0-942c-03b4b4b1e28b/resource/7b319dbf-a662-4a26-9f73-ee088ac646b4/download/egy_faostat_exchange_rates.csv",
+    "license": "CC BY-4.0",
+    "retrieved_utc": "2026-12-26T10:35:38Z",
+    "bytes": 92808,
+    "sha256": "09ad1756bdb9e9be708dd3250040c5daaf10d808d6214cfb69911d55ed3ac147"
+  }
+]
